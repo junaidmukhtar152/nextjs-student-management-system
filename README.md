@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Student Management System
 
-## Getting Started
+A full-stack Student Management System built with **Next.js, React, MongoDB, and Mongoose**.
 
-First, run the development server:
+This application allows users to manage student records through a modern, responsive dashboard.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Features
+
+- Add new student records
+- View all registered students
+- Update existing student information
+- Delete student records
+- Confirmation before deleting
+- Form validation and error handling
+- Success and error notifications
+- Responsive dashboard design
+- MongoDB database integration
+- REST API using Next.js Route Handlers
+
+## Technologies Used
+
+- Next.js
+- React.js
+- JavaScript
+- MongoDB
+- Mongoose
+- HTML
+- CSS
+- Git and GitHub
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/junaidmukhtar152/nextjs-student-management-system.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd nextjs-student-management-system
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env.local` file in the project root and add your MongoDB connection variable. Use the exact variable name expected by `lib/mongodb.js`.
+
+   ```env
+   MONGODB_URI=your_mongodb_connection_string
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Open [http://localhost:3000](http://localhost:3000).
+
+## API Endpoints
+
+| Method | Endpoint        | Purpose          |
+| ------ | --------------- | ---------------- |
+| GET    | `/api/students` | Fetch students   |
+| POST   | `/api/students` | Add a student    |
+| PUT    | `/api/students` | Update a student |
+| DELETE | `/api/students` | Delete a student |
+
+## Project Structure
+
+```text
+app/
+  about/
+  api/
+    students/
+      route.js
+  contact/
+  services/
+  students/
+  globals.css
+  layout.js
+  page.js
+
+components/
+  Navbar.js
+  Navbar.css
+
+lib/
+  mongodb.js
+  models/
+    Student.js
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Author
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+**Junaid Mukhtar**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+GitHub: [@junaidmukhtar152](https://github.com/junaidmukhtar152)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+_Built as a hands-on full-stack web development project._
